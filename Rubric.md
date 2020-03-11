@@ -5,10 +5,10 @@
   <summary><strong>Table of Contents</strong></summary>
 
 <!-- toc -->
-### Leerdoelen
-- [〽️ Server side rendering](#---server-side-rendering)
-- [❌ Service Worker](#--service-worker)
-- [❌ Critical Render Path](#--critical-render-path)
+## Leerdoelen
+- ### [〽️ Server side rendering](#---server-side-rendering)
+- ### [❌ Service Worker](#--service-worker)
+- ### [❌ Critical Render Path](#--critical-render-path)
 
 <!-- tocstop -->
 
